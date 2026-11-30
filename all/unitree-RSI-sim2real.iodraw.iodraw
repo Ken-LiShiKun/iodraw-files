@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0" version="24.7.17">
   <diagram name="第 1 页" id="WdLepp6qu_4xCRCFHBoQ">
-    <mxGraphModel dx="2309" dy="1359" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2339" pageHeight="3300" math="0" shadow="0">
+    <mxGraphModel dx="1870" dy="1100" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2339" pageHeight="3300" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -526,8 +526,14 @@
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-24" value="4090多卡多机并行&lt;br&gt;并行最优配置，渲染加速，资源调度" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1373" y="2358" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-27" target="o9Qu9Rjtpg5NBmvVGQ0j-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-27" value="ego数据赋能RSI" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="940" y="2630" width="120" height="60" as="geometry" />
+          <mxGeometry x="965" y="2607" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-28" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1162" y="2508" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
