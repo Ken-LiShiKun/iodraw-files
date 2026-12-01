@@ -4,6 +4,9 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-48" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="2722" width="509" height="162" as="geometry" />
+        </mxCell>
         <mxCell id="S5MXa0wEtuINKMSMCbf6-11" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="165" y="3198" width="1075" height="495" as="geometry" />
         </mxCell>
@@ -545,6 +548,9 @@
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-37" value="离线操作经验文本类通用skill" style="whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontColor=#ffffff;" vertex="1" parent="1">
           <mxGeometry x="414.5" y="2902" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-47" value="离线CAP skill&lt;br&gt;【引导agent code生成】" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="132.99782608695674" y="2725.0008695652177" width="240" height="51" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
