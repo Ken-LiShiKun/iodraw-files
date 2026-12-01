@@ -1,14 +1,14 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0" version="24.7.17">
   <diagram name="第 1 页" id="WdLepp6qu_4xCRCFHBoQ">
-    <mxGraphModel dx="1707" dy="1004" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2339" pageHeight="3300" math="0" shadow="0">
+    <mxGraphModel dx="1570" dy="924" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2339" pageHeight="3300" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="S5MXa0wEtuINKMSMCbf6-11" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="79" y="2439" width="977" height="711" as="geometry" />
+          <mxGeometry x="51" y="2163" width="977" height="711" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-48" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="140" y="2761" width="459" height="162" as="geometry" />
+          <mxGeometry x="112" y="2485" width="459" height="162" as="geometry" />
         </mxCell>
         <mxCell id="McMWv03wA4Cba6DlImoy-38" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="25" y="1544" width="1652" height="550" as="geometry" />
@@ -404,43 +404,43 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-1" value="离线复盘RSI-代码流执行&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
-          <mxGeometry x="320.5" y="2682" width="120" height="60" as="geometry" />
+          <mxGeometry x="292.5" y="2406" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="S5MXa0wEtuINKMSMCbf6-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-2" target="S5MXa0wEtuINKMSMCbf6-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-2" value="【双混架构】&lt;br&gt;在线agent介入——遇到问题查阅在线skill&lt;br&gt;+&lt;br&gt;&lt;div&gt;离线agent复盘——更新离线skill经验和在线纠错skill&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;sim RSI&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
-          <mxGeometry x="539.5" y="2463" width="120" height="157" as="geometry" />
+          <mxGeometry x="511.5" y="2187" width="120" height="157" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-10" target="o9Qu9Rjtpg5NBmvVGQ0j-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-10" value="在线agent介入" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
-          <mxGeometry x="690.25" y="2682" width="120" height="60" as="geometry" />
+          <mxGeometry x="662.25" y="2406" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-15" target="o9Qu9Rjtpg5NBmvVGQ0j-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-15" value="在线skill&lt;br&gt;【引导agent从错误中纠错恢复/在线快速调节的经验】" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="690.25" y="2829" width="120" height="60" as="geometry" />
+          <mxGeometry x="662.25" y="2553" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-16" target="o9Qu9Rjtpg5NBmvVGQ0j-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-16" value="&lt;div&gt;本体相关skill&lt;/div&gt;【URDF+控制代码，本体特性和可达范围、末端执行器特性】" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="217.5" y="2820" width="167" height="78" as="geometry" />
+          <mxGeometry x="189.5" y="2544" width="167" height="78" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-19" target="o9Qu9Rjtpg5NBmvVGQ0j-1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="380.4565217391305" y="2817" as="targetPoint" />
+            <mxPoint x="352.4565217391305" y="2541" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="479.5" y="2780" />
-              <mxPoint x="380.5" y="2780" />
+              <mxPoint x="451.5" y="2504" />
+              <mxPoint x="352.5" y="2504" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-19" value="&lt;div&gt;本体无关skill + 调用工具流workflow&lt;/div&gt;&lt;div&gt;【locate、grasp、move、transport】&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="398.5" y="2832" width="162" height="64" as="geometry" />
+          <mxGeometry x="370.5" y="2556" width="162" height="64" as="geometry" />
         </mxCell>
         <mxCell id="McMWv03wA4Cba6DlImoy-3" value="北京" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="329" y="1792" width="120" height="60" as="geometry" />
@@ -486,41 +486,41 @@
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="McMWv03wA4Cba6DlImoy-45" target="o9Qu9Rjtpg5NBmvVGQ0j-24">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="958" y="2142" as="targetPoint" />
+            <mxPoint x="1523.75" y="2481" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="McMWv03wA4Cba6DlImoy-45" value="几个需要讨论的问题" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="898" y="2222" width="120" height="60" as="geometry" />
+          <mxGeometry x="1463.75" y="2561" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="McMWv03wA4Cba6DlImoy-46" value="skill记录哪些内容（文本/code）" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="879.5" y="2354" width="157" height="60" as="geometry" />
+          <mxGeometry x="1445.25" y="2693" width="157" height="60" as="geometry" />
         </mxCell>
         <mxCell id="McMWv03wA4Cba6DlImoy-48" value="跨本体如何抽象技能的code（加unitreesdkpy adapter）" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1074" y="2352" width="231" height="60" as="geometry" />
+          <mxGeometry x="1639.75" y="2691" width="231" height="60" as="geometry" />
         </mxCell>
         <mxCell id="McMWv03wA4Cba6DlImoy-50" value="tools混合协议与持久化共享&lt;div&gt;重工具：MCP server&lt;/div&gt;&lt;div&gt;轻工具：内置functioncall&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="661" y="2352" width="167" height="60" as="geometry" />
+          <mxGeometry x="1226.75" y="2691" width="167" height="60" as="geometry" />
         </mxCell>
         <mxCell id="McMWv03wA4Cba6DlImoy-52" value="Agent数据轨迹保存和管理" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1555" y="2350" width="120" height="60" as="geometry" />
+          <mxGeometry x="2120.75" y="2689" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="McMWv03wA4Cba6DlImoy-54" value="多种本体sdk和运控引入" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="490.25" y="2352" width="120" height="60" as="geometry" />
+          <mxGeometry x="1056" y="2691" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="S5MXa0wEtuINKMSMCbf6-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="S5MXa0wEtuINKMSMCbf6-5" target="S5MXa0wEtuINKMSMCbf6-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="S5MXa0wEtuINKMSMCbf6-5" value="&lt;div&gt;sim2real skill&lt;/div&gt;&lt;div&gt;【专门解决sim2real gap】&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="857.5" y="2823" width="139" height="60" as="geometry" />
+          <mxGeometry x="829.5" y="2547" width="139" height="60" as="geometry" />
         </mxCell>
         <mxCell id="S5MXa0wEtuINKMSMCbf6-7" value="&lt;div&gt;sim2real真机部署RSI&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="867" y="2682" width="120" height="60" as="geometry" />
+          <mxGeometry x="839" y="2406" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="S5MXa0wEtuINKMSMCbf6-10" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;UniRSI skill架构设计&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="148" y="2468" width="218" height="38" as="geometry" />
+          <mxGeometry x="120" y="2192" width="218" height="38" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-24" value="4090多卡多机并行&lt;br&gt;并行最优配置，渲染加速，资源调度" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1373" y="2358" width="120" height="60" as="geometry" />
+          <mxGeometry x="1938.75" y="2697" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-27" target="o9Qu9Rjtpg5NBmvVGQ0j-28">
           <mxGeometry relative="1" as="geometry" />
@@ -529,34 +529,34 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-27" value="ego数据赋能RSI" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1235" y="2560" width="120" height="60" as="geometry" />
+          <mxGeometry x="1079" y="2269" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-28" value="从ego中总结通用的skill经验" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1405" y="2494" width="120" height="60" as="geometry" />
+          <mxGeometry x="1249" y="2203" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-30" value="ego示例给到agent生成sim的任务" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1405" y="2637" width="120" height="60" as="geometry" />
+          <mxGeometry x="1249" y="2346" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-32" target="o9Qu9Rjtpg5NBmvVGQ0j-37">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-32" value="离线操作数据&lt;br&gt;&lt;div&gt;成功&lt;/div&gt;&lt;div&gt;【正确性引导】&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
-          <mxGeometry x="345.5" y="3055" width="120" height="60" as="geometry" />
+          <mxGeometry x="317.5" y="2779" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-37" target="o9Qu9Rjtpg5NBmvVGQ0j-19">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-37" value="离线操作经验文本类通用skill" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="419.5" y="2941" width="120" height="60" as="geometry" />
+          <mxGeometry x="391.5" y="2665" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-47" value="离线CAP skill&lt;br&gt;【引导agent code生成】" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="153" y="2765" width="147" height="51" as="geometry" />
+          <mxGeometry x="125" y="2489" width="147" height="51" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-49" target="o9Qu9Rjtpg5NBmvVGQ0j-37">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-49" value="离线操作数据&lt;br&gt;失败&lt;br&gt;【错误归因】" style="whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" vertex="1" parent="1">
-          <mxGeometry x="499" y="3055" width="120" height="60" as="geometry" />
+          <mxGeometry x="471" y="2779" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
