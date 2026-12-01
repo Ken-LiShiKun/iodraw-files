@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0" version="24.7.17">
   <diagram name="第 1 页" id="WdLepp6qu_4xCRCFHBoQ">
-    <mxGraphModel dx="1454" dy="856" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2339" pageHeight="3300" math="0" shadow="0">
+    <mxGraphModel dx="1707" dy="1004" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2339" pageHeight="3300" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -533,13 +533,22 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-27" value="ego数据赋能RSI" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="965" y="2607" width="120" height="60" as="geometry" />
+          <mxGeometry x="1235" y="2560" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-28" value="从ego中总结通用的skill经验" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1135" y="2541" width="120" height="60" as="geometry" />
+          <mxGeometry x="1405" y="2494" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-30" value="ego示例给到agent生成sim的任务" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1135" y="2684" width="120" height="60" as="geometry" />
+          <mxGeometry x="1405" y="2637" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-32" target="o9Qu9Rjtpg5NBmvVGQ0j-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-32" value="离线操作数据" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1058" y="2820" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-37" value="离线文本类通用skill" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="938" y="2957" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
