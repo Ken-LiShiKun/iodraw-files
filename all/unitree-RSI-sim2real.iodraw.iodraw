@@ -5,7 +5,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="S5MXa0wEtuINKMSMCbf6-11" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="528" y="2732" width="1075" height="495" as="geometry" />
+          <mxGeometry x="92.75" y="2536.5" width="1075" height="495" as="geometry" />
         </mxCell>
         <mxCell id="McMWv03wA4Cba6DlImoy-38" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="25" y="1544" width="1652" height="550" as="geometry" />
@@ -412,16 +412,6 @@
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-8" target="o9Qu9Rjtpg5NBmvVGQ0j-16">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.019;entryY=0.541;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="477.9950000000001" y="2737.968" as="targetPoint" />
-            <mxPoint x="440.04000000000013" y="2679.0000000000005" as="sourcePoint" />
-            <Array as="points">
-              <mxPoint x="460" y="2679" />
-              <mxPoint x="460" y="2738" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-8" target="o9Qu9Rjtpg5NBmvVGQ0j-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -441,10 +431,10 @@
           <mxGeometry x="326" y="2924" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-16" value="&lt;div&gt;本体相关skill&lt;/div&gt;【本体特性和可达范围、末端执行器特性】" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="479" y="2643" width="134" height="48" as="geometry" />
+          <mxGeometry x="479" y="2643" width="167" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-19" value="&lt;div&gt;本体无关skill&lt;/div&gt;&lt;div&gt;【locate、grasp、move、transport】&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
-          <mxGeometry x="479" y="2712" width="138" height="48" as="geometry" />
+        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-19" value="&lt;div&gt;本体无关skill + 调用工具流workflow&lt;/div&gt;&lt;div&gt;【locate、grasp、move、transport】&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="479" y="2712" width="162" height="64" as="geometry" />
         </mxCell>
         <mxCell id="McMWv03wA4Cba6DlImoy-3" value="北京" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="329" y="1792" width="120" height="60" as="geometry" />
@@ -547,8 +537,11 @@
         <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-32" value="离线操作数据" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="121" y="2853" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-37" value="离线文本类通用skill" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="121" y="2754" width="120" height="60" as="geometry" />
+        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="o9Qu9Rjtpg5NBmvVGQ0j-37" target="o9Qu9Rjtpg5NBmvVGQ0j-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o9Qu9Rjtpg5NBmvVGQ0j-37" value="离线文本类通用skill" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="121" y="2766" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
