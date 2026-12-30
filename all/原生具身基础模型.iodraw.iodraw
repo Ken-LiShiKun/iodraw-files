@@ -4,61 +4,61 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="mjwnS14Mk-rKRLUORLT2-1" target="mjwnS14Mk-rKRLUORLT2-2">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="mjwnS14Mk-rKRLUORLT2-1" target="mjwnS14Mk-rKRLUORLT2-2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-1" value="CPT" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-1" value="CPT" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
           <mxGeometry x="490" y="313" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="mjwnS14Mk-rKRLUORLT2-2" target="mjwnS14Mk-rKRLUORLT2-7">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="mjwnS14Mk-rKRLUORLT2-2" target="mjwnS14Mk-rKRLUORLT2-7" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-2" value="SFT" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-2" value="SFT" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="816" y="313" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-4" value="真机数据怎么用" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-4" value="真机数据怎么用" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="311" y="142" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-5" value="如何做成全双工的" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-5" value="如何做成全双工的" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="659" y="136" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-6" value="训练数据如何构成&lt;br&gt;CAP还是eef" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-6" value="训练数据如何构成&lt;br&gt;CAP还是eef" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="487" y="136" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-7" value="RL" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-7" value="RL" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
           <mxGeometry x="1016" y="313" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="mjwnS14Mk-rKRLUORLT2-9" target="mjwnS14Mk-rKRLUORLT2-2">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="mjwnS14Mk-rKRLUORLT2-9" target="mjwnS14Mk-rKRLUORLT2-2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-9" value="仿真roll数据" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-9" value="仿真roll数据" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="816" y="486" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="mjwnS14Mk-rKRLUORLT2-11" target="mjwnS14Mk-rKRLUORLT2-1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="mjwnS14Mk-rKRLUORLT2-11" target="mjwnS14Mk-rKRLUORLT2-1" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-11" value="真机视频和轨迹" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-11" value="真机视频和轨迹" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="415" y="525" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="mjwnS14Mk-rKRLUORLT2-13" target="mjwnS14Mk-rKRLUORLT2-1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="mjwnS14Mk-rKRLUORLT2-13" target="mjwnS14Mk-rKRLUORLT2-1" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-13" value="reasoning部分" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="566" y="525" width="120" height="60" as="geometry" />
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-13" value="reasoning部分&lt;br&gt;&lt;div&gt;包含：行动前think、subtask规划、机器人motion运动描述、任务规划历史记忆&lt;/div&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="566" y="525" width="120" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="mjwnS14Mk-rKRLUORLT2-15" target="mjwnS14Mk-rKRLUORLT2-7">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="mjwnS14Mk-rKRLUORLT2-15" target="mjwnS14Mk-rKRLUORLT2-7" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-15" value="Agentic dagger" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-15" value="Agentic dagger" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="972" y="486" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="mjwnS14Mk-rKRLUORLT2-17" target="mjwnS14Mk-rKRLUORLT2-7">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="mjwnS14Mk-rKRLUORLT2-17" target="mjwnS14Mk-rKRLUORLT2-7" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-17" value="onpolicy-RL" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-17" value="onpolicy-RL" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1121" y="486" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="mjwnS14Mk-rKRLUORLT2-21" target="mjwnS14Mk-rKRLUORLT2-1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="mjwnS14Mk-rKRLUORLT2-21" target="mjwnS14Mk-rKRLUORLT2-1" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="331" y="449" />
@@ -66,14 +66,17 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-21" value="空间理解数据" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-21" value="空间理解数据" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="271" y="525" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-23" value="存在几个问题" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-23" value="存在几个问题" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
           <mxGeometry x="309" y="95" width="90" height="26" as="geometry" />
         </mxCell>
-        <mxCell id="mjwnS14Mk-rKRLUORLT2-34" value="思维链如何加入进去" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="318" y="229" width="120" height="60" as="geometry" />
+        <mxCell id="mjwnS14Mk-rKRLUORLT2-34" value="思维链如何加入进去" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="805" y="136" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="9V7xkkaP5bUbgaD02Fpz-1" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="295" y="86" width="821" height="151" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
