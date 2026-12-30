@@ -78,8 +78,11 @@
         <mxCell id="mjwnS14Mk-rKRLUORLT2-34" value="思维链如何加入进去" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="805" y="136" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="9V7xkkaP5bUbgaD02Fpz-3" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1310" y="172" width="120" height="60" as="geometry" />
+        <mxCell id="9V7xkkaP5bUbgaD02Fpz-3" value="上下文如何加入&lt;br&gt;推理速度提升" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="961" y="136" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="9V7xkkaP5bUbgaD02Fpz-4" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1098" y="155" width="40" height="26" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
